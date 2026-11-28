@@ -4,7 +4,7 @@ A visual reference for understanding power dissipation in CMOS circuits, transis
 
 ## CMOS Power Dissipation Infographic
 
-![CMOS Power Dissipation and Low-Power Design Techniques](./CMOS_Power_Dissipation_Verified.png)
+![CMOS Power Dissipation and Low-Power Design Techniques](./CMOS_Power_Dissipation_Verified(1).png)
 
 The infographic brings together the fundamental power equations, CMOS inverter operation, switching waveforms, MOSFET leakage mechanisms, and practical power optimization techniques.
 
